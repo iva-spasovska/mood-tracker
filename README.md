@@ -1,6 +1,8 @@
-# МојРасположение — Mood Tracker
+# МоеРасположение — Mood Tracker
 
 Angular + Firebase app за следење на расположението кај млади.
+
+🌐 **Live demo:** [https://mood-tracker-d49de.web.app](https://mood-tracker-d49de.web.app)
 
 ---
 
@@ -8,7 +10,7 @@ Angular + Firebase app за следење на расположението к�
 
 ### 1. Инсталирај ги зависностите
 ```bash
-npm install
+npm install --legacy-peer-deps
 ```
 
 ### 2. Постави Firebase проект
@@ -72,16 +74,18 @@ src/
 
 ## 🔧 Технологии
 
-- **Angular 17** (standalone components, signals, @for syntax)
+- **Angular 19** (standalone components, signals, @for syntax)
 - **Firebase Firestore** (real-time database, без backend)
 - **AngularFire** (официјална Angular+Firebase библиотека)
 - TypeScript, CSS
 
 ---
 
-## 📤 За предавање
+## 🚀 Апликацијата е хостирана на Firebase Hosting:
+🌐 [https://mood-tracker-d49de.web.app](https://mood-tracker-d49de.web.app)
 
-```bash
-ng build
-```
-Прикачи го целиот проект на GitHub. Во README опиши го проблемот (стрес кај млади) и решението.
+---
+
+## 💡 За задачата
+
+Апликацијата е инспирирана од HBSC (Health Behaviour in School-aged Children) податоците кои покажуваат висок стрес и анксиозност кај македонски адолесценти. МојРасположение им овозможува на младите да го следат своето расположение и енергија на дневна основа, да идентификуваат обрасци и да добиваат персонализирани совети за добросостојба.
